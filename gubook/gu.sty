@@ -1,0 +1,32 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{gu}[2025/07/05 Gemini Usagi LaTeX package]
+%------------------------------
+% 宏包依赖项
+%------------------------------
+\RequirePackage{amssymb, amsthm}
+\RequirePackage{etoc}
+\RequirePackage{ragged2e}
+%------------------------------
+% 数学命令、环境设置
+%------------------------------
+\numberwithin{equation}{section}
+\NewDocumentCommand{\su}{m}{\symup{#1}}
+\NewDocumentCommand{\sit}{m}{\symit{#1}}
+\NewDocumentCommand{\sbb}{m}{\symbb{#1}}
+\NewDocumentCommand{\sbu}{m}{\symbfup{#1}}
+\NewDocumentCommand{\sbi}{m}{\symbfit{#1}}
+\RenewDocumentCommand{\sc}{m}{\symcal{#1}}
+\RenewDocumentCommand{\ss}{m}{\symscr{#1}}
+\theoremstyle{definition}
+\newtheorem{Definition}{定义}[section]
+\newtheorem{Theorem}[Definition]{定理}
+\newtheorem{Lemma}[Definition]{引理}
+\newtheorem{Corollary}[Definition]{推论}
+\newtheorem{Proposition}[Definition]{命题}
+\newtheorem{Property}[Definition]{性质}
+\newtheorem{Exercise}{练习}[section]
+\theoremstyle{plain}
+\newtheorem{Example}[Definition]{例}
+\newtheorem{Remark}[Definition]{注}
+\NewDocumentEnvironment{Proof}{}{\noindent{\textbf{证：}}}{\hfill$\square$}
+\NewDocumentEnvironment{Solution}{}{\noindent\textbf{解：}}{\hfill$\rhd$}
